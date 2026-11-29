@@ -1,0 +1,26 @@
+# Local configuration and secrets
+/certs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local backups and archives
+*.bak
+*.backup
+*.tar
+*.tar.gz
+*.zip
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Runtime output
+*.log

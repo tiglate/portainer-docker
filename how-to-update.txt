@@ -1,0 +1,2 @@
+# First change the pinned image tag in docker-compose.yml.
+make upgrade               # pull, recreate, wait, and prune unused images
